@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Counter</title>
+
+
+    <style>
+  .main{
+    background: #be6262;
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    margin-top: 60px;
+    font-size: 24px;
+    width: 700px;
+        height: 400px;
+        border-radius: 8px;
+        margin-left: auto;
+        margin-right: auto;
+        box-shadow: 0 4px 8px rgba(0, 0, 0, 0.7);
+       
+
+  }
+
+  label{
+    font-size: 48px;
+    color: #fff;
+    margin-bottom: 50px;
+    margin-top: 40px;
+  }
+
+  .btnc{
+    background: #fff;
+    color: #000;
+    padding: 10px 20px;
+    font-size: 24px;
+    cursor: pointer;
+    border-radius: 8px;
+    margin-top: 50px;
+
+
+  }
+
+  .btnc:hover{
+    background: rgb(95, 72, 95);
+    color: white;
+  }
+</style>
+</head>
+<body>
+
+    <div class="main"> 
+        <label id="labelc">0</label>
+  <div>
+    <button id="btnd" class="btnc">Decrease</button>
+  <button id="btnr" class="btnc">Reset</button>
+  <button id="btni" class="btnc">Increase</button></div>
+  </div>
+   
+  <script>
+    let btnd = document.getElementById('btnd');
+ let btnr = document.getElementById('btnr');
+ let btni = document.getElementById('btni');
+ let label = document.getElementById('labelc')
+
+ let count = 0;
+
+ btnd.onclick = function() {
+   count--;
+
+   label.textContent = count;
+
+
+ }
+
+btnr.onclick = function() {
+   count = 0;
+
+   label.textContent = count;
+
+
+ }
+
+ btni.onclick = function() {
+
+     count++;
+
+   label.textContent = count;
+
+
+ };
+
+
+  </script>
+</body>
+</html>
